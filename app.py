@@ -13,7 +13,7 @@ import streamlit as st
 # PAGE CONFIG & SAFETY BANNER
 # ==============================================================================
 st.set_page_config(
-    page_title="Career Venture Lab | PSY-4 (AP Statistics)",
+    page_title="Blessy Marc Career Venture Lab | PSY-4 (AP Statistics)",
     page_icon="📊",
     layout="wide",
 )
